@@ -1,1 +1,410 @@
 
+/* =========================================
+   FONTES DO SITE
+   ========================================= */
+
+/* Importa fontes do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap');
+
+
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+   ========================================= */
+
+/* Remove margens e espaçamentos padrões dos elementos */
+* {
+    margin: 0;
+    padding: 0;
+
+    /* Faz largura e altura incluírem bordas e espaçamentos */
+    box-sizing: border-box;
+}
+
+/* Configura o corpo inteiro da página */
+body {
+    /* Cor de fundo bege */
+    background-color: #f4efe7;
+
+    /* Cor padrão dos textos */
+    color: #39332d;
+
+    /* Fonte principal */
+    font-family: 'Cormorant Garamond', serif;
+
+    /* Altura mínima igual à altura da tela */
+    min-height: 100vh;
+
+    /* Espaçamento interno da página */
+    padding: 30px 20px;
+}
+
+
+/* =========================================
+   CABEÇALHO
+   ========================================= */
+
+.cabecalho {
+    /* Centraliza os textos */
+    text-align: center;
+
+    /* Espaçamento abaixo do cabeçalho */
+    margin-bottom: 55px;
+}
+
+/* Texto pequeno acima do título */
+.frase-superior {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #9a8061;
+    margin-bottom: 15px;
+}
+
+/* Título principal */
+.cabecalho h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 60px;
+    font-weight: normal;
+    color: #514438;
+}
+
+/* Texto abaixo do título */
+.subtitulo {
+    font-size: 19px;
+    color: #82766b;
+    margin-top: 8px;
+}
+
+
+/* =========================================
+   LISTA DE CARTAS
+   ========================================= */
+
+.lista-cartas {
+    /* Organiza os envelopes em colunas */
+    display: grid;
+
+    /* Cria colunas que se adaptam ao espaço disponível */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+    /* Espaço entre os envelopes */
+    gap: 35px;
+
+    /* Limita a largura máxima da área */
+    max-width: 1000px;
+
+    /* Centraliza a lista na página */
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   ENVELOPES
+   ========================================= */
+
+.envelope {
+    /* Permite posicionar elementos dentro do envelope */
+    position: relative;
+
+    /* Altura do envelope */
+    height: 170px;
+
+    /* Fundo bege claro */
+    background: #e8dcc8;
+
+    /* Borda discreta */
+    border: 1px solid #c9b99f;
+
+    /* Cantos arredondados */
+    border-radius: 5px;
+
+    /* Sombra ao redor */
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.10);
+
+    /* Permite esconder partes dos elementos que ultrapassarem o envelope */
+    overflow: hidden;
+
+    /* Muda o cursor para indicar que é clicável */
+    cursor: pointer;
+
+    /* Transição suave para efeitos visuais */
+    transition: transform 0.3s, box-shadow 0.3s;
+
+    /* Organiza o conteúdo interno */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    /* Espaçamento interno */
+    padding: 20px;
+}
+
+/* Efeito quando o mouse passa sobre o envelope */
+.envelope:hover {
+    /* Levanta um pouco o envelope */
+    transform: translateY(-7px);
+
+    /* Aumenta a sombra */
+    box-shadow: 0 14px 25px rgba(0, 0, 0, 0.16);
+}
+
+/* Parte triangular superior do envelope */
+.envelope::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    /* Cria um triângulo usando bordas */
+    border-left: 50% solid transparent;
+    border-right: 50% solid transparent;
+    border-top: 85px solid rgba(120, 95, 65, 0.12);
+}
+
+/* Título que aparece no envelope */
+.envelope h3 {
+    position: relative;
+    z-index: 1;
+
+    font-size: 23px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Data exibida no envelope */
+.envelope .data {
+    position: relative;
+    z-index: 1;
+
+    font-size: 15px;
+    margin-top: 7px;
+    color: #766858;
+}
+
+
+/* =========================================
+   CORES DAS CASAS DE HOGWARTS
+   ========================================= */
+
+/* Estilo dos envelopes da Corvinal */
+.envelope.corvinal {
+    background: #dce3eb;
+    border-color: #899bb0;
+}
+
+/* Estilo dos envelopes da Lufa-Lufa */
+.envelope.lufa-lufa {
+    background: #f1e5b8;
+    border-color: #c4a94d;
+}
+
+
+/* =========================================
+   LACRE DE CERA
+   ========================================= */
+
+.lacre {
+    /* Formato circular */
+    width: 48px;
+    height: 48px;
+
+    /* Transforma o elemento em círculo */
+    border-radius: 50%;
+
+    /* Centraliza o símbolo dentro do lacre */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Tamanho do símbolo */
+    font-size: 23px;
+
+    /* Coloca o lacre acima dos outros elementos */
+    position: relative;
+    z-index: 2;
+
+    /* Pequena sombra */
+    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.20);
+}
+
+/* Lacre da Corvinal: azul e bronze */
+.lacre.corvinal {
+    background: #263e5b;
+    color: #c6a66b;
+}
+
+/* Lacre da Lufa-Lufa: preto e amarelo */
+.lacre.lufa-lufa {
+    background: #29251d;
+    color: #e7c44c;
+}
+
+
+/* =========================================
+   JANELA DA CARTA
+   ========================================= */
+
+/* Fundo escuro que cobre a página */
+.modal {
+    /* Fica por cima dos outros elementos */
+    position: fixed;
+    inset: 0;
+
+    /* Fundo transparente escuro */
+    background: rgba(0, 0, 0, 0.65);
+
+    /* Centraliza a carta */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Espaçamento nas laterais */
+    padding: 20px;
+
+    /* Começa escondido */
+    opacity: 0;
+    visibility: hidden;
+
+    /* Transição ao abrir e fechar */
+    transition: opacity 0.3s, visibility 0.3s;
+
+    /* Garante que fique acima dos demais elementos */
+    z-index: 100;
+}
+
+/* Classe adicionada pelo JavaScript quando a carta abre */
+.modal.aberto {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* =========================================
+   PAPEL DA CARTA
+   ========================================= */
+
+.conteudo-modal {
+    /* Cor de papel */
+    background: #fffaf0;
+
+    /* Limita a largura */
+    width: 100%;
+    max-width: 650px;
+
+    /* Limita a altura e permite rolagem */
+    max-height: 85vh;
+    overflow-y: auto;
+
+    /* Espaçamento interno */
+    padding: 45px;
+
+    /* Borda discreta */
+    border: 1px solid #d7c7a9;
+
+    /* Sombra */
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+
+    /* Permite posicionar o botão de fechar */
+    position: relative;
+}
+
+/* Botão de fechar */
+.botao-fechar {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+
+    background: none;
+    border: none;
+
+    font-size: 30px;
+    color: #746858;
+
+    cursor: pointer;
+}
+
+/* Identificação da casa dentro da carta */
+.carta-casa {
+    text-align: center;
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #8d7657;
+    margin-bottom: 10px;
+}
+
+/* Data da carta */
+.carta-data {
+    text-align: center;
+    color: #9b8a77;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+/* Título da carta aberta */
+.conteudo-modal h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 43px;
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Texto principal da carta */
+.carta-texto {
+    font-size: 20px;
+    line-height: 1.8;
+
+    /* Preserva as quebras de linha do texto */
+    white-space: pre-line;
+}
+
+/* Assinatura ao final */
+.assinatura {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    text-align: right;
+    margin-top: 35px;
+}
+
+
+/* =========================================
+   RODAPÉ
+   ========================================= */
+
+.rodape {
+    text-align: center;
+    color: #9a8b7c;
+    font-size: 15px;
+    margin-top: 70px;
+}
+
+
+/* =========================================
+   ADAPTAÇÃO PARA CELULARES
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    /* Diminui o título principal */
+    .cabecalho h1 {
+        font-size: 45px;
+    }
+
+    /* Reduz o espaçamento interno da carta */
+    .conteudo-modal {
+        padding: 35px 22px;
+    }
+
+    /* Ajusta o tamanho do título da carta */
+    .conteudo-modal h2 {
+        font-size: 35px;
+    }
+
+    /* Ajusta o tamanho do texto da carta */
+    .carta-texto {
+        font-size: 18px;
+    }
+}
+
