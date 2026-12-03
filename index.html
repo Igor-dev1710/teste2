@@ -1,1 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- Define a codificação para aceitar acentos e caracteres especiais -->
+    <meta charset="UTF-8">
+
+    <!-- Faz o site se adaptar a celulares, tablets e computadores -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Nome que aparece na aba do navegador -->
+    <title>Cartas para você ❤️</title>
+
+    <!-- Conecta o arquivo CSS, responsável pela aparência do site -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Cabeçalho principal do site -->
+    <header class="cabecalho">
+
+        <!-- Pequeno texto decorativo acima do título -->
+        <p class="frase-superior">UM PEQUENO LUGAR PARA NÓS</p>
+
+        <!-- Título principal da página -->
+        <h1>Cartas para você</h1>
+
+        <!-- Texto de apresentação -->
+        <p class="subtitulo">Palavras que meu coração guardou.</p>
+
+    </header>
+
+
+    <!-- Área principal onde os envelopes serão colocados pelo JavaScript -->
+    <main>
+
+        <!-- O JavaScript identifica este espaço pelo ID lista-cartas -->
+        <section id="lista-cartas" class="lista-cartas">
+
+            <!-- Os envelopes serão criados automaticamente aqui -->
+
+        </section>
+
+    </main>
+
+
+    <!-- Janela que aparece quando uma carta é aberta -->
+    <!-- Começa escondida e será exibida pelo JavaScript -->
+    <div id="modal-carta" class="modal">
+
+        <!-- Conteúdo interno da janela -->
+        <div class="conteudo-modal">
+
+            <!-- Botão para fechar a carta -->
+            <button id="fechar-carta" class="botao-fechar" aria-label="Fechar carta">
+                &times;
+            </button>
+
+            <!-- Identificação da casa de Hogwarts -->
+            <p id="carta-casa" class="carta-casa"></p>
+
+            <!-- Data da carta -->
+            <p id="carta-data" class="carta-data"></p>
+
+            <!-- Título da carta -->
+            <h2 id="carta-titulo"></h2>
+
+            <!-- Texto principal da carta -->
+            <div id="carta-texto" class="carta-texto"></div>
+
+            <!-- Assinatura ao final da carta -->
+            <p class="assinatura">Com carinho, ❤️</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Rodapé do site -->
+    <footer class="rodape">
+        Feito com carinho, especialmente para você.
+    </footer>
+
+
+    <!-- Conecta o arquivo JavaScript, responsável pelas funcionalidades -->
+    <!-- É carregado no final para que os elementos HTML já existam -->
+    <script src="script.js"></script>
+
+</body>
+</html>
 
